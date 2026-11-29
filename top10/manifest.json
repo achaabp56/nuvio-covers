@@ -1,0 +1,22 @@
+{
+  "id": "nuvio.top10.clean",
+  "version": "1.0.0",
+  "name": "Top 10 da Semana (limpo)",
+  "description": "Top 10 da semana em anime, com pôsteres limpos, sem notas no pôster.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "anime"
+  ],
+  "catalogs": [
+    {
+      "type": "anime",
+      "id": "top10",
+      "name": "Top 10 da Semana 🏆"
+    }
+  ],
+  "idPrefixes": [
+    "top10:"
+  ]
+}
